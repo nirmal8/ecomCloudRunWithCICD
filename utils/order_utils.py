@@ -20,7 +20,7 @@ def validate_payload(data: Dict[str, Any]):
         raise ValueError(f"Missing fields: {missing}")
     
     items = data["items"]
-    if not isinstanse(items, List) or len(items) == 0:
+    if not isinstance(items, List) or len(items) == 0:
         raise ValueError("`Items` must be a non empty list")
     for i, it in enumerate(items):
         for key in ("sku", "name", "qty", "unit_price"):
