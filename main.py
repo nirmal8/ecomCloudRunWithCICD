@@ -50,7 +50,7 @@ def order_event(request):
         "status":           "processed",
         "order_id":         enriched["order_id"],
         "processing_id":    enriched["processing_id"],
-        "processed_at":     enriched["processed_at"],
+        "processed_at":     enriched["processing_time"],
         "items_count":      len(enriched["items"]),
         "total_amount":     enriched["total_amount"],
         "payment_method":   enriched["payment_method"],
